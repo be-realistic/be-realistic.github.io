@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "updated": "2026-11-28T10:32:05.195Z",
+  "latestVersion": "1.0.0",
+  "minVersion": "",
+  "releaseNotes": [],
+  "maintenance": {
+    "on": false,
+    "message": ""
+  },
+  "disabledTools": [],
+  "announcements": [],
+  "analytics": {
+    "goatcounter": ""
+  }
+}
